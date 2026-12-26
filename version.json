@@ -1,8 +1,8 @@
 {
-    "version":  "6.0.65",
-    "sha512":  "9f726633cf9db608f61880be285b8636f4e076185eb3ae6f48cf8ea862fdc250aee78cbafa6d8c9dbc0a42e9fe68425c39806cceba5ee8f528bfd66011679728",
-    "downloadUrl":  "https://github.com/Apnkk/Z-FLIX-app/releases/download/v6.0.65/Z-Movies_6.0.65_x64-setup.exe",
-    "mandatory":  false,
-    "date":  "2026-11-27",
-    "changes":  "Changement de résolution immédiat dans le lecteur (480p / 720p / 1080p / 4K), bascule automatique sur source compatible, proxy média étendu et erreurs de lecture fiabilisées."
+    "version": "6.0.66",
+    "sha512": "b38571b6f507669702a4d59b2bef6f757bf08382e82c61ca07c75742947c852d4790312ba889df7bce1c7ff5ad9ef9ebab6f91a34b086c1696d7bb27d568be55",
+    "downloadUrl": "https://github.com/Apnkk/Z-FLIX-app/releases/download/v6.0.66/Z-Movies_6.0.66_x64-setup.exe",
+    "mandatory": false,
+    "date": "2026-12-26",
+    "changes": "Fermeture temporaire de Z-FLIX : ajout de l'écran d'état hors ligne synchronisé avec le statut du service."
 }
