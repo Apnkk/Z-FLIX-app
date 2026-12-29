@@ -1,8 +1,8 @@
 {
-    "version": "6.0.67",
-    "sha512": "88bd90213fd81663be33660910a92e43bcca0d0f6298ac9ec7b16b1549c87a33e8b4314a368f971fafe46e9f3763416d7014ff1986fe411c9177be59a573c7b4",
-    "downloadUrl": "https://github.com/Apnkk/Z-FLIX-app/releases/download/v6.0.67/Z-Movies_6.0.67_x64-setup.exe",
+    "version": "6.0.68",
+    "sha512": "5fea392f374ce0fdd34a76aa0376d10cd5563586e08779701722a556c6fee02a38d91055f4144d057f70ece3331adf9a3bd6a5096a73405d9e45321578d37589",
+    "downloadUrl": "https://github.com/Apnkk/Z-FLIX-app/releases/download/v6.0.68/Z-Movies_6.0.68_x64-setup.exe",
     "mandatory": false,
     "date": "2026-12-29",
-    "changes": "Nouvel écran de fermeture temporaire dédié à Z-Movies (ambiance cinéma OLED), avec accès administrateur conservé."
+    "changes": "Correctif : envoi du jeton admin sur les requêtes catalogue TMDB sous maintenance (retour de la bannière hero et des rangées Tendances / Top 10)."
 }
