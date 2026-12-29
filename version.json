@@ -1,8 +1,8 @@
 {
-    "version": "6.0.66",
-    "sha512": "b38571b6f507669702a4d59b2bef6f757bf08382e82c61ca07c75742947c852d4790312ba889df7bce1c7ff5ad9ef9ebab6f91a34b086c1696d7bb27d568be55",
-    "downloadUrl": "https://github.com/Apnkk/Z-FLIX-app/releases/download/v6.0.66/Z-Movies_6.0.66_x64-setup.exe",
+    "version": "6.0.67",
+    "sha512": "88bd90213fd81663be33660910a92e43bcca0d0f6298ac9ec7b16b1549c87a33e8b4314a368f971fafe46e9f3763416d7014ff1986fe411c9177be59a573c7b4",
+    "downloadUrl": "https://github.com/Apnkk/Z-FLIX-app/releases/download/v6.0.67/Z-Movies_6.0.67_x64-setup.exe",
     "mandatory": false,
-    "date": "2026-12-26",
-    "changes": "Fermeture temporaire de Z-FLIX : ajout de l'écran d'état hors ligne synchronisé avec le statut du service."
+    "date": "2026-12-29",
+    "changes": "Nouvel écran de fermeture temporaire dédié à Z-Movies (ambiance cinéma OLED), avec accès administrateur conservé."
 }
